@@ -9,7 +9,7 @@ import jakarta.persistence.Table;
 public class User {
 
     @Id
-    private String email;
+    private String email; 
 
     private String name;
     private String password;
